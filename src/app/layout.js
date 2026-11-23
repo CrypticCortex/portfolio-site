@@ -12,7 +12,7 @@ export const metadata = {
   description: 'Kalyan, Software Engineer I at Guidewire in Bangalore: agents, evals and memory for AI. The site is a living map of everything he has built and how it connects.',
 };
 
-export const viewport = { themeColor: '#100e0c' };
+export const viewport = { themeColor: '#100e0c', colorScheme: 'dark', viewportFit: 'cover' };
 
 export default function Layout({ children }) {
   return (
