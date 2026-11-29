@@ -23,7 +23,7 @@ export default function Header() {
             </Link>
             <nav className="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
               {links.map(([href, label]) => <NavLink key={label} href={href} label={label} />)}
-              <a href="mailto:152802887+CrypticCortex@users.noreply.github.com" className="btn ml-2 !py-1.5">Talk?</a>
+              <a href="https://linkedin.com/in/crypticcortex" target="_blank" rel="noopener noreferrer" className="btn ml-2 !py-1.5">Talk?</a>
             </nav>
             <button className="rounded-full bg-maroon px-4 py-1.5 text-sm font-semibold text-paper lg:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Menu">
               {open ? "Close" : "Menu"}
@@ -35,7 +35,7 @@ export default function Header() {
             {links.map(([href, label]) => (
               <Link key={label} href={href} className="rounded-2xl px-4 py-3 text-base font-semibold text-ink active:bg-paper2">{label}</Link>
             ))}
-            <a href="mailto:152802887+CrypticCortex@users.noreply.github.com" className="btn mt-1 justify-center !py-3">Talk?</a>
+            <a href="https://linkedin.com/in/crypticcortex" target="_blank" rel="noopener noreferrer" className="btn mt-1 justify-center !py-3">Talk?</a>
           </nav>
         )}
       </div>

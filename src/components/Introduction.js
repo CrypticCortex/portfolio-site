@@ -18,7 +18,7 @@ export default function Introduction() {
             <div className="flex flex-wrap gap-3 pt-1">
               <a href="#work" className="btn">Selected work ↓</a>
               <Link href="/research" className="btn-ghost">Research</Link>
-              <a href={`mailto:${profile.email}`} className="btn-ghost">Say hello</a>
+              <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="btn-ghost">Say hello</a>
             </div>
           </div>
           <div className="order-1 mx-auto md:order-2">

@@ -6,7 +6,6 @@ export const profile = {
   tagline: ['Software × AI.', 'Researcher.', 'Builder.'],
   bio: 'research papers before graduation, production AI after — I build systems that think, remember, and ship. everything else is configuration.',
   location: 'Bangalore, IN',
-  email: '152802887+CrypticCortex@users.noreply.github.com',
   github: 'https://github.com/CrypticCortex',
   linkedin: 'https://linkedin.com/in/crypticcortex',
 };
